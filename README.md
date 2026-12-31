@@ -28,7 +28,7 @@ internship starting in February 2027.
 
 ---
 
-## Project Roadmap
+## Projects
 
 ### Homelab — Self-Hosted Infrastructure
 
