@@ -62,7 +62,7 @@ remote access to private services.
 
 ---
 
-## Currently Learning
+## Deployed technologies
 
 - Linux kernel internals
 - Docker and container orchestration
