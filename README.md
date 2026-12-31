@@ -77,4 +77,3 @@ remote access to private services.
 
 - French — Bilingual
 - English — Bilingual
-- 2.5 years living in Australia
